@@ -1,5 +1,23 @@
-node_modules/
+# OS files
+Thumbs.db
+db.properties
 .DS_Store
-.env
-dist/
-build/
+.directory
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.project
+.settings/
+.metadata/
+
+# Local/scratch workspace files
+scratch/
+tmp/
+temp/
+*.log
